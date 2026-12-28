@@ -1,0 +1,195 @@
+body{
+    padding: 24px 20px;
+    margin: 0;
+    font-family: 'Roboto';
+}
+
+header{
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    margin: -10px 0 10px 0;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(33, 33, 33);
+}
+
+.contacts{
+    display: flex;
+    gap: 40px;
+}
+
+.logonav{
+    display: flex;
+    align-items: center;
+    gap: 93px;
+}
+
+nav{
+    display: flex;
+    gap: 40px;
+}
+
+.logo{
+    max-width: 145px;
+    max-height: 20px;
+}
+
+.big{
+    height: 600px;
+    margin: 0 -24px;
+    background: rgba(47, 48, 58, 1);
+    color: white;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.big h1{
+    font-size: 44px;
+    font-weight: 900;
+    letter-spacing: 6%;
+    line-height: 60px;
+}
+
+.big button{
+    border-radius: 4px;
+    border: 0;
+    width: 216px;
+    height: 50px;
+    color: white;
+    background: rgba(33, 150, 243, 1);
+}
+
+.points div h4{
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 3%;
+}
+
+.points div p{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 3%;
+    color: rgba(117, 117, 117, 1);
+}
+
+.points{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 94px;
+    margin-bottom: 94px;
+}
+
+.points div{
+    width: 270px;
+    height: 74px;
+}
+
+.wwd{
+    text-align: center;
+    margin-bottom: 92px;
+}
+
+.wwd h2{
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 3%;
+    color: rgba(33, 33, 33, 1);
+    margin-bottom: 50px;
+}
+
+.wwd img{
+    width: 370px;
+    height: 294px;
+}
+
+.imgs{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.team h2{
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 3%;
+    text-align: center;
+    color: rgba(33, 33, 33, 1);
+    margin-bottom: 50px;
+}
+
+.team{
+    padding-top: 92px;
+    background: rgba(245, 244, 250, 1);
+    margin: 0 -24px;
+}
+
+.people{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.people img{
+    max-width: 270px;
+    max-height: 260px;
+}
+
+.people div{
+    background-color: white;
+    margin-bottom: 94px;
+    text-align: center;
+}
+
+.people p{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 3%;
+    color: rgba(33, 33, 33, 1);
+}
+
+.people .role{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 3%;
+    color: rgba(117, 117, 117, 1);
+}
+
+footer{
+    background-color: rgba(47, 48, 58, 1);
+    padding: 70px 215px;
+    margin: 0 -24px;
+    margin-bottom: 0;
+}
+
+.footer-address {
+  font-style: normal;
+  font-size: 14px;
+  line-height: 1.71;
+}
+
+.address-location {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.address-contact {
+  color: rgba(255, 255, 255, 0.6);
+  text-decoration: none;
+}
+
+footer address{
+    display: flex;
+    flex-direction: column;
+}
